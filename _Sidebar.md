@@ -1,2 +1,4 @@
-<p> Home </p>
-<p> Attributions </p>
+<ul>
+<li> Home
+<li> Attributions
+</ul>
